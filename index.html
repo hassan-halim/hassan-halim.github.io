@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Assistant</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 50px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        p.subtitle { color: #7f8c8d; margin-top: 0; }
+
+        /* Dashboard Grid */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            text-decoration: none;
+            color: #34495e;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: #ecf0f1;
+        }
+
+        /* Task List Section */
+        .tasks {
+            border-top: 2px solid #eee;
+            padding-top: 20px;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #f9f9f9;
+        }
+
+        input[type="checkbox"] { margin-right: 15px; }
+    </style>
+</head>
+<script src='https://wotnot-app.preprod.cloud.unifonic.com/chat-widget/33cee2358bcc435bba0f60d9554788f9b3e27db7f0674278919f3b0d488d62.js' defer></script>
+  <body>
+<div class="container">
+    <header>
+        <h1>Hello, [Your Name]</h1>
+        <p class="subtitle">Your Personal Dashboard & Assistant</p>
+    </header>
+
+    <!-- Quick Links Grid -->
+    <section class="dashboard-grid">
+        <a href="https://mail.google.com" target="_blank" class="card">
+            <strong>📧 Email</strong>
+        </a>
+        <a href="https://calendar.google.com" target="_blank" class="card">
+            <strong>📅 Calendar</strong>
+        </a>
+        <a href="https://github.com" target="_blank" class="card">
+            <strong>💻 GitHub</strong>
+        </a>
+        <a href="https://notion.so" target="_blank" class="card">
+            <strong>📝 Notes</strong>
+        </a>
+    </section>
+
+    <!-- Simple To-Do List -->
+    <section class="tasks">
+        <h3>Today's Priorities</h3>
+        <div class="task-item">
+            <input type="checkbox"> <span>Check daily emails</span>
+        </div>
+        <div class="task-item">
+            <input type="checkbox"> <span>Update personal repo</span>
+        </div>
+        <div class="task-item">
+            <input type="checkbox"> <span>Plan tomorrow's schedule</span>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
